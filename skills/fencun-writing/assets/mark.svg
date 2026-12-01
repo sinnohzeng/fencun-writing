@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>分寸写作</title>
+  <defs>
+    <clipPath id="tile"><rect width="64" height="64" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#d9df9c"/>
+    <g transform="rotate(38 32 32)">
+      <path fill="#25352b" d="M22 7h20a2 2 0 0 1 2 2v6h-9v4h9v6h-6v4h6v6L33.5 56q-1.5 3-3 0L20 35V9a2 2 0 0 1 2-2Z"/>
+      <path d="M32 39v17" fill="none" stroke="#d9df9c" stroke-width="3"/>
+      <circle cx="32" cy="38" r="3.5" fill="#d9df9c"/>
+    </g>
+  </g>
+</svg>

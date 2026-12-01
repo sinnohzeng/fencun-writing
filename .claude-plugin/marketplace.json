@@ -1,0 +1,24 @@
+{
+  "name": "fencun-writing",
+  "owner": {
+    "name": "Sinnoh"
+  },
+  "metadata": {
+    "description": "给准备署名发出的中文稿写初稿、改稿和审稿。"
+  },
+  "plugins": [
+    {
+      "name": "fencun-writing",
+      "source": "./",
+      "description": "起草和审改署名中文稿，保留作者口气，写清谁说过什么、谁答应做什么。",
+      "category": "writing",
+      "keywords": [
+        "chinese",
+        "writing",
+        "editing",
+        "stance",
+        "anti-ai-taste"
+      ]
+    }
+  ]
+}

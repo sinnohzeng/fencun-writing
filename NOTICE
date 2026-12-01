@@ -1,0 +1,13 @@
+分寸写作 fencun-writing
+Copyright (c) 2026 Sinnoh
+
+技能正文、文档、示例和配置使用 CC BY 4.0，见 LICENSE。
+Python 脚本使用 MIT，见 LICENSE-MIT。
+
+任仲然《怎样写作》，党建读物出版社，2019 年。第四讲讨论材料，第七讲讨论讲话人的身份，第十二讲讨论如何改自己的稿和别人的稿。分寸写作借鉴了其中的编辑经验。
+
+de-ai-tech-writing 随参考资料提供，包中未列作者和许可证。技术段落区分已知行为与推断、保留可检索名称的做法受这份资料启发。其原文、例稿和配图规范未收入安装包。
+
+KKKKhazix/human-writing，https://github.com/KKKKhazix/human-writing
+MIT 许可，Copyright (c) 2026 Human Writing Skill contributors。
+早期版本关于空泛排比、结尾拔高和材料不足时缩短篇幅的判断参考了这一项目。

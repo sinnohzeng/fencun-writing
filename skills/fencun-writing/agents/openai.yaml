@@ -1,0 +1,6 @@
+interface:
+  display_name: "分寸写作"
+  short_description: "起草和审改署名中文稿，保留作者的口气，写清每一句承诺的来处"
+  default_prompt: "用 $fencun-writing 帮我改顺这段要署名发出的稿子，留住我的口气，也看看有没有哪句话替别人拍了板。"
+  icon_small: "./assets/favicon-32.png"
+  icon_large: "./assets/apple-touch-icon.png"
