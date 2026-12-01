@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "fencun-writing",
   "displayName": "分寸写作",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "起草和审改署名中文稿，保留作者口气，写清谁说过什么、谁答应做什么。",
   "author": {
     "name": "Sinnoh"

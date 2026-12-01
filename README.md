@@ -16,6 +16,8 @@
 
 能核对原稿时，可以直接看它改了哪几个字。想看一篇长稿值不值得署名，可以拿同一份手记、几份匿名成稿和事先写下的判据自己读一遍。[匿名试写](evals/2.3.0/samples.md) · [评审与复现](evals/2.3.0/README.md)
 
+维护这份技能，也从自己真正要发的稿子开始。碰到不合意的改动，留一份原稿、改坏的那句和自己最后采用的写法。有些偏好只属于这一篇。怀疑是技能的问题，就把稿子脱敏，换个场合再试，再找一道理应反过来处理的题。两边都说得通，才重写正文里管这件事的那一段。场景和样稿留在评测里。
+
 ## 使用
 
 **在聊天窗口试用**，粘贴技能正文从“分寸写作”标题开始的文字，然后贴自己的材料和要求。一份正文就能使用。
@@ -27,7 +29,7 @@ claude plugin marketplace add sinnohzeng/fencun-writing
 claude plugin install fencun-writing@fencun-writing
 ```
 
-**Codex** 使用项目内的 `.agents/skills/fencun-writing/`。下载所需版本的技能 ZIP，将其中的 `fencun-writing/` 解压到项目的 `.agents/skills/`，再新开会话。使用检出版本时，也可以直接把本仓的 `skills/fencun-writing/` 复制到相同位置。输入“用分寸写作审一下这段通知”即可试用。[下载 2.3.0 技能包](releases/fencun-writing-skill-2.3.0.zip?raw=true) · [版本与校验和](https://github.com/sinnohzeng/fencun-writing/releases/tag/v2.3.0)
+**Codex** 使用项目内的 `.agents/skills/fencun-writing/`。下载所需版本的技能 ZIP，将其中的 `fencun-writing/` 解压到项目的 `.agents/skills/`，再新开会话。使用检出版本时，也可以直接把本仓的 `skills/fencun-writing/` 复制到相同位置。输入“用分寸写作审一下这段通知”即可试用。[下载 2.3.1 技能包](releases/fencun-writing-skill-2.3.1.zip?raw=true) · [版本与校验和](https://github.com/sinnohzeng/fencun-writing/releases/tag/v2.3.1)
 
 ## 核验
 
